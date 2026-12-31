@@ -59,19 +59,6 @@
     });
   }
 
-  // ── PARTICULES DU HERO ──
-  var pc = document.getElementById('pc');
-  if(pc && !reduceMotion){
-    var cols=['rgba(122,182,72,','rgba(184,217,240,','rgba(46,111,173,'];
-    var n = window.innerWidth < 700 ? 15 : 35;
-    for(var i=0;i<n;i++){
-      var p=document.createElement('div'); p.className='particle';
-      var s=Math.random()*6+2, col=cols[Math.floor(Math.random()*3)];
-      p.style.cssText='width:'+s+'px;height:'+s+'px;left:'+Math.random()*100+'%;background:'+col+(Math.random()*.5+.3)+');animation-duration:'+(Math.random()*14+8)+'s;animation-delay:'+(Math.random()*10)+'s;';
-      pc.appendChild(p);
-    }
-  }
-
   // ── VIDÉO DU HERO : pause si « réduire les animations » ──
   var vid = document.getElementById('heroVideo');
   if(vid && reduceMotion){ vid.removeAttribute('autoplay'); vid.pause(); }
